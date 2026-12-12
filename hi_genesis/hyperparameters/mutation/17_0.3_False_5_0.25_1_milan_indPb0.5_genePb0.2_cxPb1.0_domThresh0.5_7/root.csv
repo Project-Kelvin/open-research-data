@@ -1,0 +1,7 @@
+root_generation,meta_pop_size,genesis_pop_size,dominance
+1,10,2,1.0
+1,10,2,0.4
+2,20,1,0.4
+2,20,1,0.4
+3,10,2,0.4444444444444444
+3,10,2,0.6

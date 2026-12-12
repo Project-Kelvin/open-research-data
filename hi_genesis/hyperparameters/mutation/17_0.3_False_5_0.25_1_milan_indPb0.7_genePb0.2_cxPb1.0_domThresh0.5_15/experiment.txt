@@ -1,0 +1,38 @@
+No. of SFCRs: 17
+Traffic Scale: 3.0
+Traffic Pattern: Pattern A
+Link Bandwidth: 5
+No. of CPUs: 0.25
+Time taken: 217.02
+Qualified Individuals: 1
+Meta Pop Size: 10
+Genesis Pop Size: 2
+Rejection Rate: 0
+Sigma: 14.242861075479986
+AR: 1.0
+Latency: 83.0
+Population Size: 20
+Max Generations: 100
+Meta Population Size: 4
+Genesis Population Size: 5
+Meta Max Generations: 20
+Genesis Max Generations: 5
+Max Memory Demand: 100
+Min Acceptance Rate: 0.95
+Max Latency: 100
+Max Power: 300
+Min Qualification Individual: 1
+Meta Crossover Probability: 1.0
+Meta Individual Mutation Probability: 0.7
+Genesis Crossover Probability: 1.0
+Genesis Individual Mutation Probability: 0.7
+Meta Gene Mutation Probability: 0.7
+Genesis Gene Mutation Probability: 0.7
+Dominance Threshold: 0.5
+Root Individual: -1
+Evaluate Online: False
+Seed: 4072747
+Environment: milan
+Individual Mutation Probability: 0.7
+Gene Mutation Probability: 0.2
+Crossover Probability: 1.0

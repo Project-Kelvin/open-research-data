@@ -1,0 +1,24 @@
+[2026-10-09T13:29:05.551634] experiment=RL_15_0.1_False_10_1_25N50E segment=0 acceptance_ratio=0.16666666666666666 calculated_delay=1932.657712832864 measured_latency=nan total_execution_time=24887.3189099 episodes_used=100 converged=false termination_reason=max_episodes_reached run=0 seed=96637
+accepted_sfcrs=10 failed_sfcrs=50 hosts_available=25
+[2026-10-09T21:11:23.094473] experiment=RL_15_0.1_False_10_1_25N50E segment=1 acceptance_ratio=0.140625 calculated_delay=1146.2993420021064 measured_latency=nan total_execution_time=27737.525990216003 episodes_used=100 converged=false termination_reason=max_episodes_reached run=0 seed=96637
+accepted_sfcrs=9 failed_sfcrs=55 hosts_available=25
+[2026-10-10T05:28:20.939305] experiment=RL_15_0.1_False_10_1_25N50E segment=2 acceptance_ratio=0.07352941176470588 calculated_delay=1434.3092279843786 measured_latency=nan total_execution_time=29817.800155827994 episodes_used=100 converged=false termination_reason=max_episodes_reached run=0 seed=96637
+accepted_sfcrs=5 failed_sfcrs=63 hosts_available=25
+[2026-10-10T14:00:13.380139] experiment=RL_15_0.1_False_10_1_25N50E segment=3 acceptance_ratio=0.1388888888888889 calculated_delay=1229.8277543768722 measured_latency=nan total_execution_time=30712.397227301 episodes_used=100 converged=false termination_reason=max_episodes_reached run=0 seed=96637
+accepted_sfcrs=10 failed_sfcrs=62 hosts_available=25
+[2026-10-10T23:12:21.166950] experiment=RL_15_0.1_False_10_1_25N50E segment=4 acceptance_ratio=0.13157894736842105 calculated_delay=1633.4284199035712 measured_latency=nan total_execution_time=33127.761230439995 episodes_used=100 converged=false termination_reason=max_episodes_reached run=0 seed=96637
+accepted_sfcrs=10 failed_sfcrs=66 hosts_available=25
+[2026-10-11T08:48:44.999174] experiment=RL_15_0.1_False_10_1_25N50E segment=5 acceptance_ratio=0.125 calculated_delay=1632.1276033276067 measured_latency=nan total_execution_time=34583.805930979 episodes_used=100 converged=false termination_reason=max_episodes_reached run=0 seed=96637
+accepted_sfcrs=10 failed_sfcrs=70 hosts_available=25
+[2026-10-11T18:56:59.998762] experiment=RL_15_0.1_False_10_1_25N50E segment=6 acceptance_ratio=0.11904761904761904 calculated_delay=1235.9680444995836 measured_latency=nan total_execution_time=36494.965547789994 episodes_used=100 converged=false termination_reason=max_episodes_reached run=0 seed=96637
+accepted_sfcrs=10 failed_sfcrs=74 hosts_available=25
+[2026-10-12T05:43:58.739116] experiment=RL_15_0.1_False_10_1_25N50E segment=7 acceptance_ratio=0.11363636363636363 calculated_delay=2031.8806099446097 measured_latency=nan total_execution_time=38818.702092275984 episodes_used=100 converged=false termination_reason=max_episodes_reached run=0 seed=96637
+accepted_sfcrs=10 failed_sfcrs=78 hosts_available=25
+[2026-10-12T17:18:11.833643] experiment=RL_15_0.1_False_10_1_25N50E segment=8 acceptance_ratio=0.10869565217391304 calculated_delay=1428.7063487306139 measured_latency=nan total_execution_time=41653.06857006502 episodes_used=100 converged=false termination_reason=max_episodes_reached run=0 seed=96637
+accepted_sfcrs=10 failed_sfcrs=82 hosts_available=25
+[2026-10-13T05:41:00.963879] experiment=RL_15_0.1_False_10_1_25N50E segment=9 acceptance_ratio=0.10416666666666667 calculated_delay=1332.3885964383048 measured_latency=nan total_execution_time=44569.090571829 episodes_used=100 converged=false termination_reason=max_episodes_reached run=0 seed=96637
+accepted_sfcrs=10 failed_sfcrs=86 hosts_available=25
+[2026-10-13T18:20:20.070768] experiment=RL_15_0.1_False_10_1_25N50E segment=10 acceptance_ratio=0.1 calculated_delay=1732.8779148530662 measured_latency=nan total_execution_time=45559.04727025697 episodes_used=100 converged=false termination_reason=max_episodes_reached run=0 seed=96637
+accepted_sfcrs=10 failed_sfcrs=90 hosts_available=24
+[2026-10-14T07:28:17.648342] experiment=RL_15_0.1_False_10_1_25N50E segment=11 acceptance_ratio=0.0673076923076923 calculated_delay=1320.1808008559512 measured_latency=nan total_execution_time=47277.528012819996 episodes_used=100 converged=false termination_reason=max_episodes_reached run=0 seed=96637
+accepted_sfcrs=7 failed_sfcrs=97 hosts_available=23

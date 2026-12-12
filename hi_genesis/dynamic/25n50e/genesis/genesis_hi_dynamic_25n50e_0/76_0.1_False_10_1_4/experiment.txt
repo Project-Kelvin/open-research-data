@@ -1,0 +1,30 @@
+Experiment Name: 76_0.1_False_10_1_4
+Completed Date: 2026-09-11 18:27:40
+No. of SFCRs: 304
+Traffic Scale: 1.0
+Traffic Pattern: Pattern A
+Link Bandwidth: 10
+No. of CPUs: 1
+Time taken: 1641.96
+Qualified Individuals: 0
+Minimum Acceptance Rate: 1.0
+Maximum Latency: 100
+Maximum Power: 50
+Minimum Qualified Individuals: 1
+Population Size: 20
+Maximum Number of Generations: 100
+Maximum Memory Demand: 100
+Mutation Probability: 0.7
+Gene Mutation Probability: 0.7
+Crossover Probability: 1.0
+Evaluation Type: Hybrid
+Is VNF CC Disabled: False
+Is Dijkstra Used: False
+Is Gaussian Disabled: False
+Activation Function: sin
+Initial Weight Limit: 3.141592653589793
+Rejection Rate: 0.05
+Sigma: 1.0
+Retrain: False
+Random Input Weights: False
+Number of Neurons: 2

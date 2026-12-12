@@ -1,0 +1,56 @@
+========================================================================
+1. CONVERGENCE RATE — Fisher's exact test + effect sizes
+========================================================================
+                   converged   n
+id                              
+higenesis_easy            20  20
+higenesis_hardest         20  20
+higenesis_medium          20  20
+  higenesis_medium (100%) vs higenesis_hardest (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  higenesis_medium (100%) vs higenesis_easy (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  higenesis_hardest (100%) vs higenesis_medium (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  higenesis_hardest (100%) vs higenesis_easy (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  higenesis_easy (100%) vs higenesis_medium (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  higenesis_easy (100%) vs higenesis_hardest (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+
+========================================================================
+2. LOG-RANK TEST — generations-to-converge, censored at budget
+========================================================================
+OMNIBUS log-rank test across all algorithms:
+chi2=5.054, p=0.079887
+  higenesis_medium vs higenesis_hardest: chi2=5.043, p=0.024728 | Holm-adjusted p=0.0741843116931
+  higenesis_medium vs higenesis_easy: chi2=0.197, p=0.656939 | Holm-adjusted p=0.656938841515
+  higenesis_hardest vs higenesis_medium: chi2=5.043, p=0.024728 | Holm-adjusted p=0.0741843116931
+  higenesis_hardest vs higenesis_easy: chi2=2.267, p=0.132160 | Holm-adjusted p=0.264319991615
+  higenesis_easy vs higenesis_medium: chi2=0.197, p=0.656939 | Holm-adjusted p=0.656938841515
+  higenesis_easy vs higenesis_hardest: chi2=2.267, p=0.132160 | Holm-adjusted p=0.264319991615
+Holm-Bonferroni correction: Fisher m=3, pairwise log-rank m=3; omnibus excluded. Reversed comparisons count once; adjusted p <= 0.05 is significant.
+
+========================================================================
+3. KAPLAN-MEIER median generations-to-converge
+========================================================================
+  higenesis_easy: KM median = 14.0 (converged 20/20)
+  higenesis_hardest: KM median = 23.0 (converged 20/20)
+  higenesis_medium: KM median = 9.0 (converged 20/20)
+
+========================================================================
+4. HAZARD RATIO — Cox proportional hazards model
+========================================================================
+  higenesis_medium vs higenesis_hardest: HR=0.490 (95% CI 0.257-0.935), p=0.0306 [HR<1 means higenesis_hardest converges more slowly than higenesis_medium]
+  higenesis_medium vs higenesis_easy: HR=0.870 (95% CI 0.462-1.640), p=0.6669 [HR<1 means higenesis_easy converges more slowly than higenesis_medium]
+  higenesis_hardest vs higenesis_medium: HR=2.039 (95% CI 1.069-3.890), p=0.0306 [HR<1 means higenesis_medium converges more slowly than higenesis_hardest]
+  higenesis_hardest vs higenesis_easy: HR=1.613 (95% CI 0.849-3.066), p=0.1444 [HR<1 means higenesis_easy converges more slowly than higenesis_hardest]
+  higenesis_easy vs higenesis_medium: HR=1.149 (95% CI 0.610-2.167), p=0.6669 [HR<1 means higenesis_medium converges more slowly than higenesis_easy]
+  higenesis_easy vs higenesis_hardest: HR=0.620 (95% CI 0.326-1.178), p=0.1444 [HR<1 means higenesis_hardest converges more slowly than higenesis_easy]
+
+========================================================================
+5. VARGHA-DELANEY A12 — all runs, generations restricted to 100 (secondary)
+========================================================================
+  higenesis_medium vs higenesis_hardest: A12=0.726 (large effect; A12>0.5 favors higenesis_medium)
+  higenesis_medium vs higenesis_easy: A12=0.581 (small effect; A12>0.5 favors higenesis_medium)
+  higenesis_hardest vs higenesis_medium: A12=0.274 (large effect; A12>0.5 favors higenesis_hardest)
+  higenesis_hardest vs higenesis_easy: A12=0.365 (small effect; A12>0.5 favors higenesis_hardest)
+  higenesis_easy vs higenesis_medium: A12=0.419 (small effect; A12>0.5 favors higenesis_easy)
+  higenesis_easy vs higenesis_hardest: A12=0.635 (small effect; A12>0.5 favors higenesis_easy)
+
+KM plot saved to km_plot.pdf

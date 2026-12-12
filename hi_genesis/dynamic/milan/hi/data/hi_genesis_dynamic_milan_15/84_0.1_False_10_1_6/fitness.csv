@@ -1,0 +1,7 @@
+method,generation,root_generation,meta_generation,genesis_generation,average_ar,max_ar,min_ar,average_latency,max_latency,min_latency
+surrogate,1,1,1,1,0.25357142857142856,1.0,0.0,7568.7,50000.0,53.0
+surrogate,2,1,2,1,0.4458333333333334,1.0,0.0,5080.1,50000.0,47.0
+emulator,2,1,2,1,1.0,1.0,1.0,114.0,114.0,114.0
+surrogate,3,1,2,2,0.4714285714285714,1.0,0.011904761904761904,90.35,371.0,45.0
+surrogate,4,1,2,3,0.4821428571428571,1.0,0.011904761904761904,84.75,371.0,41.0
+emulator,4,1,2,3,1.0,1.0,1.0,89.0,89.0,89.0

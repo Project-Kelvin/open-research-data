@@ -1,0 +1,5 @@
+dom_thresh,runs,mean_generations,median_generations,max_generations,min_generations,q1_generations,q3_generations,iqr_generations,generations_upper_lower,std_deviation_generations,converged_number,convergence_percent,mean_time_taken,std_deviation_time_taken,q1_time_taken,q3_time_taken,iqr_time_taken,time_taken_upper_lower
+0.2,20,18.65,9.0,100,1,2.75,23.0,20.25,10.55-34.35,24.8,19,95.0,318.83,451.9,39.88,394.16,354.29,180.32-643.04
+0.5,20,10.65,6.0,52,1,2.0,14.25,12.25,6.55-18.46,12.53,20,100.0,206.02,240.69,40.09,288.34,248.25,127.04-355.79
+0.7,20,14.7,13.5,39,1,8.75,17.75,9.0,10.6-19.96,10.63,20,100.0,272.14,190.74,157.9,349.95,192.05,197.11-364.64
+1.0,20,15.55,11.0,35,2,9.75,23.5,13.75,11.45-20.4,10.29,20,100.0,277.81,184.24,155.09,396.23,241.14,203.63-364.34

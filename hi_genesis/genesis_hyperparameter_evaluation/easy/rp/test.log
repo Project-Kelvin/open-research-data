@@ -1,0 +1,56 @@
+========================================================================
+1. CONVERGENCE RATE — Fisher's exact test + effect sizes
+========================================================================
+      converged   n
+id                 
+0.00         20  20
+0.05         20  20
+0.10          0  20
+  0.1 (0%) vs 0.05 (100%): Fisher p=0.000000 | risk diff=-1.00 | RR=0.00 | OR(Haldane)=0.00 | Holm-adjusted p=4.35266673115e-11
+  0.1 (0%) vs 0.0 (100%): Fisher p=0.000000 | risk diff=-1.00 | RR=0.00 | OR(Haldane)=0.00 | Holm-adjusted p=4.35266673115e-11
+  0.05 (100%) vs 0.1 (0%): Fisher p=0.000000 | risk diff=+1.00 | RR=inf | OR(Haldane)=1681.00 | Holm-adjusted p=4.35266673115e-11
+  0.05 (100%) vs 0.0 (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  0.0 (100%) vs 0.1 (0%): Fisher p=0.000000 | risk diff=+1.00 | RR=inf | OR(Haldane)=1681.00 | Holm-adjusted p=4.35266673115e-11
+  0.0 (100%) vs 0.05 (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+
+========================================================================
+2. LOG-RANK TEST — generations-to-converge, censored at budget
+========================================================================
+OMNIBUS log-rank test across all algorithms:
+chi2=92.613, p=0.000000
+  0.1 vs 0.05: chi2=46.513, p=0.000000 | Holm-adjusted p=2.73101022776e-11
+  0.1 vs 0.0: chi2=43.412, p=0.000000 | Holm-adjusted p=8.87001137342e-11
+  0.05 vs 0.1: chi2=46.513, p=0.000000 | Holm-adjusted p=2.73101022776e-11
+  0.05 vs 0.0: chi2=41.652, p=0.000000 | Holm-adjusted p=1.09074849225e-10
+  0.0 vs 0.1: chi2=43.412, p=0.000000 | Holm-adjusted p=8.87001137342e-11
+  0.0 vs 0.05: chi2=41.652, p=0.000000 | Holm-adjusted p=1.09074849225e-10
+Holm-Bonferroni correction: Fisher m=3, pairwise log-rank m=3; omnibus excluded. Reversed comparisons count once; adjusted p <= 0.05 is significant.
+
+========================================================================
+3. KAPLAN-MEIER median generations-to-converge
+========================================================================
+  0.0: KM median = 1.0 (converged 20/20)
+  0.05: KM median = 12.0 (converged 20/20)
+  0.1: KM median = inf (converged 0/20)
+
+========================================================================
+4. HAZARD RATIO — Cox proportional hazards model
+========================================================================
+  0.1 vs 0.05: HR=861703431.091 (95% CI 0.000-inf), p=0.9953 [HR<1 means 0.05 converges more slowly than 0.1]
+  0.1 vs 0.0: HR=861703426.576 (95% CI 0.000-inf), p=0.9953 [HR<1 means 0.0 converges more slowly than 0.1]
+  0.05 vs 0.1: HR=0.000 (95% CI 0.000-inf), p=0.9953 [HR<1 means 0.1 converges more slowly than 0.05]
+  0.05 vs 0.0: HR=83.351 (95% CI 10.332-672.416), p=0.0000 [HR<1 means 0.0 converges more slowly than 0.05]
+  0.0 vs 0.1: HR=0.000 (95% CI 0.000-inf), p=0.9953 [HR<1 means 0.1 converges more slowly than 0.0]
+  0.0 vs 0.05: HR=0.012 (95% CI 0.001-0.097), p=0.0000 [HR<1 means 0.05 converges more slowly than 0.0]
+
+========================================================================
+5. VARGHA-DELANEY A12 — all runs, generations restricted to 100 (secondary)
+========================================================================
+  0.1 vs 0.05: A12=0.000 (large effect; A12>0.5 favors 0.1)
+  0.1 vs 0.0: A12=0.000 (large effect; A12>0.5 favors 0.1)
+  0.05 vs 0.1: A12=1.000 (large effect; A12>0.5 favors 0.05)
+  0.05 vs 0.0: A12=0.003 (large effect; A12>0.5 favors 0.05)
+  0.0 vs 0.1: A12=1.000 (large effect; A12>0.5 favors 0.0)
+  0.0 vs 0.05: A12=0.998 (large effect; A12>0.5 favors 0.0)
+
+KM plot saved to km_plot.png

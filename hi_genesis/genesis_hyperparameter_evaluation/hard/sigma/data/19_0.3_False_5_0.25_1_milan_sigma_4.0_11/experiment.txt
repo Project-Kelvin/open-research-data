@@ -1,0 +1,30 @@
+Experiment Name: 19_0.3_False_5_0.25_1_milan_sigma_4.0_11
+Completed Date: 2026-08-27 16:12:28
+No. of SFCRs: 76
+Traffic Scale: 3.0
+Traffic Pattern: Pattern A
+Link Bandwidth: 5
+No. of CPUs: 0.25
+Time taken: 255.27
+Qualified Individuals: 1
+Minimum Acceptance Rate: 0.9
+Maximum Latency: 100
+Minimum Qualified Individuals: 1
+Population Size: 20
+Maximum Number of Generations: 100
+Maximum Memory Demand: 100
+Mutation Probability: 0.7
+Gene Mutation Probability: 0.7
+Crossover Probability: 1.0
+Evaluation Type: Offline
+Is VNF CC Disabled: False
+Is Dijkstra Used: False
+Is Gaussian Disabled: False
+Activation Function: sin
+Initial Weight Limit: 3.141592653589793
+Rejection Rate: 0.05
+Sigma: 4.0
+Retrain: False
+Random Input Weights: False
+Number of Neurons: 2
+Seed: 2925917

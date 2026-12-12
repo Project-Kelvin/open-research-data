@@ -1,0 +1,9 @@
+method,meta_generation,genesis_generation,ar,latency
+surrogate,0,0,1.0,76.0
+surrogate,0,0,0.9629629629629629,51.0
+surrogate,0,0,0.8518518518518519,47.0
+surrogate,0,0,0.8425925925925926,46.0
+surrogate,0,0,0.75,45.0
+surrogate,0,0,0.7407407407407407,44.0
+surrogate,0,0,0.49074074074074076,42.0
+emulator,0,0,1.0,76.0

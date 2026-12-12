@@ -1,0 +1,82 @@
+========================================================================
+1. CONVERGENCE RATE — Fisher's exact test + effect sizes
+========================================================================
+      converged   n
+id                 
+1.0          20  20
+4.0          20  20
+8.0          20  20
+16.0         20  20
+  1.0 (100%) vs 16.0 (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  1.0 (100%) vs 8.0 (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  1.0 (100%) vs 4.0 (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  16.0 (100%) vs 1.0 (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  16.0 (100%) vs 8.0 (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  16.0 (100%) vs 4.0 (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  8.0 (100%) vs 1.0 (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  8.0 (100%) vs 16.0 (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  8.0 (100%) vs 4.0 (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  4.0 (100%) vs 1.0 (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  4.0 (100%) vs 16.0 (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+  4.0 (100%) vs 8.0 (100%): Fisher p=1.000000 | risk diff=+0.00 | RR=1.00 | OR(Haldane)=1.00 | Holm-adjusted p=1
+
+========================================================================
+2. LOG-RANK TEST — generations-to-converge, censored at budget
+========================================================================
+OMNIBUS log-rank test across all algorithms:
+chi2=25.802, p=0.000010
+  1.0 vs 16.0: chi2=13.540, p=0.000234 | Holm-adjusted p=0.000934119302891
+  1.0 vs 8.0: chi2=25.444, p=0.000000 | Holm-adjusted p=2.73213958065e-06
+  1.0 vs 4.0: chi2=14.220, p=0.000163 | Holm-adjusted p=0.000813235607998
+  16.0 vs 1.0: chi2=13.540, p=0.000234 | Holm-adjusted p=0.000934119302891
+  16.0 vs 8.0: chi2=1.567, p=0.210609 | Holm-adjusted p=0.550131372744
+  16.0 vs 4.0: chi2=0.000, p=0.988473 | Holm-adjusted p=0.988473052673
+  8.0 vs 1.0: chi2=25.444, p=0.000000 | Holm-adjusted p=2.73213958065e-06
+  8.0 vs 16.0: chi2=1.567, p=0.210609 | Holm-adjusted p=0.550131372744
+  8.0 vs 4.0: chi2=1.770, p=0.183377 | Holm-adjusted p=0.550131372744
+  4.0 vs 1.0: chi2=14.220, p=0.000163 | Holm-adjusted p=0.000813235607998
+  4.0 vs 16.0: chi2=0.000, p=0.988473 | Holm-adjusted p=0.988473052673
+  4.0 vs 8.0: chi2=1.770, p=0.183377 | Holm-adjusted p=0.550131372744
+Holm-Bonferroni correction: Fisher m=6, pairwise log-rank m=6; omnibus excluded. Reversed comparisons count once; adjusted p <= 0.05 is significant.
+
+========================================================================
+3. KAPLAN-MEIER median generations-to-converge
+========================================================================
+  1.0: KM median = 14.0 (converged 20/20)
+  16.0: KM median = 4.0 (converged 20/20)
+  4.0: KM median = 3.0 (converged 20/20)
+  8.0: KM median = 2.0 (converged 20/20)
+
+========================================================================
+4. HAZARD RATIO — Cox proportional hazards model
+========================================================================
+  1.0 vs 16.0: HR=3.414 (95% CI 1.727-6.749), p=0.0004 [HR<1 means 16.0 converges more slowly than 1.0]
+  1.0 vs 8.0: HR=6.956 (95% CI 3.004-16.109), p=0.0000 [HR<1 means 8.0 converges more slowly than 1.0]
+  1.0 vs 4.0: HR=3.551 (95% CI 1.793-7.036), p=0.0003 [HR<1 means 4.0 converges more slowly than 1.0]
+  16.0 vs 1.0: HR=0.293 (95% CI 0.148-0.579), p=0.0004 [HR<1 means 1.0 converges more slowly than 16.0]
+  16.0 vs 8.0: HR=1.507 (95% CI 0.798-2.846), p=0.2063 [HR<1 means 8.0 converges more slowly than 16.0]
+  16.0 vs 4.0: HR=1.008 (95% CI 0.541-1.876), p=0.9809 [HR<1 means 4.0 converges more slowly than 16.0]
+  8.0 vs 1.0: HR=0.144 (95% CI 0.062-0.333), p=0.0000 [HR<1 means 1.0 converges more slowly than 8.0]
+  8.0 vs 16.0: HR=0.664 (95% CI 0.351-1.253), p=0.2063 [HR<1 means 16.0 converges more slowly than 8.0]
+  8.0 vs 4.0: HR=0.660 (95% CI 0.349-1.250), p=0.2024 [HR<1 means 4.0 converges more slowly than 8.0]
+  4.0 vs 1.0: HR=0.282 (95% CI 0.142-0.558), p=0.0003 [HR<1 means 1.0 converges more slowly than 4.0]
+  4.0 vs 16.0: HR=0.992 (95% CI 0.533-1.848), p=0.9809 [HR<1 means 16.0 converges more slowly than 4.0]
+  4.0 vs 8.0: HR=1.515 (95% CI 0.800-2.869), p=0.2024 [HR<1 means 8.0 converges more slowly than 4.0]
+
+========================================================================
+5. VARGHA-DELANEY A12 — all runs, generations restricted to 100 (secondary)
+========================================================================
+  1.0 vs 16.0: A12=0.158 (large effect; A12>0.5 favors 1.0)
+  1.0 vs 8.0: A12=0.090 (large effect; A12>0.5 favors 1.0)
+  1.0 vs 4.0: A12=0.149 (large effect; A12>0.5 favors 1.0)
+  16.0 vs 1.0: A12=0.843 (large effect; A12>0.5 favors 16.0)
+  16.0 vs 8.0: A12=0.386 (small effect; A12>0.5 favors 16.0)
+  16.0 vs 4.0: A12=0.502 (negligible effect; A12>0.5 favors 16.0)
+  8.0 vs 1.0: A12=0.910 (large effect; A12>0.5 favors 8.0)
+  8.0 vs 16.0: A12=0.614 (small effect; A12>0.5 favors 8.0)
+  8.0 vs 4.0: A12=0.627 (small effect; A12>0.5 favors 8.0)
+  4.0 vs 1.0: A12=0.851 (large effect; A12>0.5 favors 4.0)
+  4.0 vs 16.0: A12=0.497 (negligible effect; A12>0.5 favors 4.0)
+  4.0 vs 8.0: A12=0.372 (small effect; A12>0.5 favors 4.0)
+
+KM plot saved to km_plot.png

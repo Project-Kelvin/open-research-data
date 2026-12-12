@@ -1,0 +1,4 @@
+method,generation,root_generation,meta_generation,genesis_generation,ar,latency,rp,sigma,metaID,genesisID
+surrogate,1,1,1,1,1.0,55.0,0,2.8834594178884827,c182031a-3257-42e0-a962-30e37b6487a2,5335d02d-8de7-44b1-8c6b-ffd6ab45f8e4
+surrogate,1,1,1,1,0.25,53.0,0.33,14.37,9def79fd-e668-4f4a-99fa-8123f32eeca4,077b3863-2054-4330-bd19-cbe2dc7a5a1a
+emulator,1,1,1,1,1.0,60.0,0,2.8834594178884827,c182031a-3257-42e0-a962-30e37b6487a2,5335d02d-8de7-44b1-8c6b-ffd6ab45f8e4

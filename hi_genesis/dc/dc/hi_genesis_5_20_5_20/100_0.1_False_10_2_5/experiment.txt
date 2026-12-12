@@ -1,0 +1,11 @@
+No. of SFCRs: 100
+Traffic Scale: 1.0
+Traffic Pattern: Pattern A
+Link Bandwidth: 10
+No. of CPUs: 2
+Time taken: 759.36
+Qualified Individuals: 1
+Rejection Rate: 0.016775222269077752
+Sigma: 9.865239390071046
+AR: 0.98
+Latency: 61.0

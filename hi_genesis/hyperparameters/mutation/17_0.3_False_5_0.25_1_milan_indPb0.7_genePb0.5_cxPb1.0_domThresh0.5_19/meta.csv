@@ -1,0 +1,5 @@
+root_generation,meta_generation,average_rejection_rate,max_rejection_rate,min_rejection_rate,average_sigma,max_sigma,min_sigma,dominance
+1,1,0.78,0.78,0.78,17.07,17.07,17.07,1.0
+1,1,0.78,0.78,0.78,17.07,17.07,17.07,0.0
+2,1,0.41900000000000004,0.85,0.07,12.531,25.35,2.35,0.8333333333333334
+2,2,0.45026512889191955,0.88,0,12.417666718458689,25.332487490310207,0,1.0

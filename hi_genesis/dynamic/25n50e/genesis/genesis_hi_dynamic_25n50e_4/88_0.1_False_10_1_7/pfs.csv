@@ -1,0 +1,6 @@
+method, generation, latency, ar
+surrogate, 1, 52.0, 0.9204545454545454
+surrogate, 1, 49.0, 0.8977272727272727
+surrogate, 1, 49.0, 0.8977272727272727
+surrogate, 1, 48.0, 0.8522727272727273
+emulator, 2, 88.0, 0.9204545454545454

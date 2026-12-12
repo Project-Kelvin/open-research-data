@@ -34,3 +34,9 @@
 | Data Directory                 | Description                                                                                                        |
 | ------------------------------ | ------------------------------------------------------------------------------------------------------------------ |
 | [genesis_power](genesis_power) | Data generated during the experiments conducted to evaluate the energy-aware SFC embedding approach using GENESIS. |
+
+## HiGENESIS
+
+| Data Directory                 | Description                                                                                                        |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------------ |
+| [hi_genesis](hi_genesis) | Data generated during the experiments conducted to evaluate HiGENESIS. |

@@ -1,0 +1,3 @@
+method,generation,root_generation,meta_generation,genesis_generation,average_ar,max_ar,min_ar,average_latency,max_latency,min_latency
+surrogate,1,1,1,1,0.6771739130434783,1.0,0.20652173913043478,59.2,63.0,55.0
+emulator,1,1,1,1,1.0,1.0,1.0,61.0,61.0,61.0

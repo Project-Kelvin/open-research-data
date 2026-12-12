@@ -1,0 +1,178 @@
+========================================================================
+TOPOLOGY milan
+========================================================================
+
+-- milan / segment 0 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (1/20): p=3.047e-10, OR(Haldane)=533.00 | Holm-adjusted p=2.13280669827e-09
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=46.351, p=9.888e-12 | Holm-adjusted p=9.88753590244e-11
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 1.000 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=380.0, p=1.187e-06, A12=0.050 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=2.37430362832e-06
+
+-- milan / segment 1 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=47.059, p=6.888e-12 | Holm-adjusted p=8.26538165885e-11
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 1.000 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.757e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.10885528758e-07
+
+-- milan / segment 2 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (1/20): p=3.047e-10, OR(Haldane)=533.00 | Holm-adjusted p=2.13280669827e-09
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=44.243, p=2.901e-11 | Holm-adjusted p=2.03047788582e-10
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 1.000 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=379.0, p=1.371e-06, A12=0.052 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=2.37430362832e-06
+
+-- milan / segment 3 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=45.904, p=1.242e-11 | Holm-adjusted p=1.11774948394e-10
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 1.000 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=398.0, p=9.122e-08, A12=0.005 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.10885528758e-07
+
+-- milan / segment 4 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=45.904, p=1.242e-11 | Holm-adjusted p=1.11774948394e-10
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 1.000 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.786e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.10885528758e-07
+
+-- milan / segment 5 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=44.243, p=2.901e-11 | Holm-adjusted p=2.03047788582e-10
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 1.000 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.796e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.10885528758e-07
+
+-- milan / segment 6 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=46.691, p=8.313e-12 | Holm-adjusted p=9.14411253312e-11
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 1.000 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.786e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.10885528758e-07
+
+-- milan / segment 7 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (6/20): p=3.34e-06, OR(Haldane)=91.46 | Holm-adjusted p=1.67019076919e-05
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=28.780, p=8.107e-08 | Holm-adjusted p=4.05359238373e-07
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 0.916 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.796e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.10885528758e-07
+
+-- milan / segment 8 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (13/20): p=0.008316, OR(Haldane)=22.78 | Holm-adjusted p=0.033264033264
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=14.793, p=0.00012 | Holm-adjusted p=0.00047989383605
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 0.775 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.776e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.10885528758e-07
+
+-- milan / segment 9 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (18/20): p=0.4872, OR(Haldane)=5.54 | Holm-adjusted p=1
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=11.323, p=0.0007657 | Holm-adjusted p=0.00153140449234
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 0.725 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.776e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.10885528758e-07
+
+-- milan / segment 10 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (20/20): p=1, OR(Haldane)=1.00 | Holm-adjusted p=1
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=13.000, p=0.0003115 | Holm-adjusted p=0.000934472930302
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 0.750 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.796e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.10885528758e-07
+
+-- milan / segment 11 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (20/20): p=1, OR(Haldane)=1.00 | Holm-adjusted p=1
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=9.750, p=0.001793 | Holm-adjusted p=0.00179322715185
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 0.700 (medium; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.786e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.10885528758e-07
+========================================================================
+TOPOLOGY 25n50e
+========================================================================
+
+-- 25n50e / segment 0 --
+  Fisher  HiGENESIS (19/20) vs GENESIS (1/20): p=5.818e-09, OR(Haldane)=361.00 | Holm-adjusted p=3.49083871839e-08
+  Fisher  HiGENESIS (19/20) vs RL (0/20): p=3.047e-10, OR(Haldane)=533.00 | Holm-adjusted p=2.43749336945e-09
+  Log-rank HiGENESIS vs GENESIS: chi2=40.257, p=2.227e-10 | Holm-adjusted p=1.55882582259e-09
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 0.974 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=373.0, p=3.063e-06, A12=0.068 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=3.06257201454e-06
+
+-- 25n50e / segment 1 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=45.904, p=1.242e-11 | Holm-adjusted p=1.49033264525e-10
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 1.000 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.796e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.14324634009e-07
+
+-- 25n50e / segment 2 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=41.971, p=9.264e-11 | Holm-adjusted p=1.01902518998e-09
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 1.000 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.796e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.14324634009e-07
+
+-- 25n50e / segment 3 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=41.971, p=9.264e-11 | Holm-adjusted p=1.01902518998e-09
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 1.000 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.796e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.14324634009e-07
+
+-- 25n50e / segment 4 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=41.971, p=9.264e-11 | Holm-adjusted p=1.01902518998e-09
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 1.000 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.786e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.14324634009e-07
+
+-- 25n50e / segment 5 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=39.000, p=4.238e-10 | Holm-adjusted p=2.54283325565e-09
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 1.000 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.796e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.14324634009e-07
+
+-- 25n50e / segment 6 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (2/20): p=3.352e-09, OR(Haldane)=303.40 | Holm-adjusted p=2.34608736809e-08
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=41.971, p=9.264e-11 | Holm-adjusted p=1.01902518998e-09
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 1.000 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.786e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.14324634009e-07
+
+-- 25n50e / segment 7 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (5/20): p=7.709e-07, OR(Haldane)=115.55 | Holm-adjusted p=3.85428639044e-06
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=31.909, p=1.616e-08 | Holm-adjusted p=8.07796314469e-08
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 0.950 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.796e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.14324634009e-07
+
+-- 25n50e / segment 8 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (12/20): p=0.003276, OR(Haldane)=27.88 | Holm-adjusted p=0.013104013104
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=18.778, p=1.469e-05 | Holm-adjusted p=5.87473906952e-05
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 0.825 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.796e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.14324634009e-07
+
+-- 25n50e / segment 9 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (17/20): p=0.2308, OR(Haldane)=8.20 | Holm-adjusted p=0.692307692308
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=13.000, p=0.0003115 | Holm-adjusted p=0.000934472930302
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 0.750 (large; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.796e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.14324634009e-07
+
+-- 25n50e / segment 10 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (19/20): p=1, OR(Haldane)=3.15 | Holm-adjusted p=1
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=5.571, p=0.01826 | Holm-adjusted p=0.0182558605875
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 0.625 (small; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.786e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.14324634009e-07
+
+-- 25n50e / segment 11 --
+  Fisher  HiGENESIS (20/20) vs GENESIS (20/20): p=1, OR(Haldane)=1.00 | Holm-adjusted p=1
+  Fisher  HiGENESIS (20/20) vs RL (0/20): p=1.451e-11, OR(Haldane)=1681.00 | Holm-adjusted p=3.48213338492e-10
+  Log-rank HiGENESIS vs GENESIS: chi2=6.882, p=0.008705 | Holm-adjusted p=0.0174101780949
+  A12 generations (all runs, restricted to 100; n=20 vs 20): 0.650 (medium; >0.5 favors HiGENESIS)
+  Mann-Whitney U HV (n=20 vs 20): U=400.0, p=6.786e-08, A12=0.000 (large; <0.5 means HiGENESIS higher HV) | Holm-adjusted p=8.14324634009e-07
+
+Holm-Bonferroni correction (milan): Fisher m=24, pairwise log-rank m=12, Mann-Whitney m=12; omnibus excluded. Adjusted p <= 0.05 is significant.
+
+Holm-Bonferroni correction (25n50e): Fisher m=24, pairwise log-rank m=12, Mann-Whitney m=12; omnibus excluded. Adjusted p <= 0.05 is significant.

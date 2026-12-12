@@ -1,0 +1,4 @@
+method, generation, average_ar, max_ar, min_ar, average_latency, max_latency, min_latency
+surrogate, 1, 0.8541666666666667, 0.9166666666666666, 0.75, 294.8, 2171.0, 60.0
+surrogate, 2, 0.8616666666666666, 0.9333333333333333, 0.75, 266.15, 2171.0, 59.0
+surrogate, 3, 0.86, 0.95, 0.75, 158.45, 1142.0, 59.0

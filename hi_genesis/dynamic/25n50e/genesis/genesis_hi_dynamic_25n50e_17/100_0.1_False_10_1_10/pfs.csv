@@ -1,0 +1,3 @@
+method, generation, latency, ar
+surrogate, 1, 47.0, 0.86
+emulator, 2, 52.0, 0.86

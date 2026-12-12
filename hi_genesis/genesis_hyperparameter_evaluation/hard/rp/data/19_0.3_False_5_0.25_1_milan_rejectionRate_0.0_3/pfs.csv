@@ -1,0 +1,4 @@
+method, generation, latency, ar
+surrogate, 1, 123.0, 1.0
+surrogate, 2, 123.0, 1.0
+surrogate, 3, 99.0, 1.0

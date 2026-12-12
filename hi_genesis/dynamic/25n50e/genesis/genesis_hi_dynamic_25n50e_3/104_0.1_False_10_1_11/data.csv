@@ -1,0 +1,3 @@
+method, generation, average_ar, max_ar, min_ar, average_latency, max_latency, min_latency
+surrogate, 1, 0.6841346153846153, 0.8942307692307693, 0.2403846153846154, 45.35, 67.0, 34.0
+emulator, 2, 0.8942307692307693, 0.8942307692307693, 0.8942307692307693, 65.0, 65.0, 65.0

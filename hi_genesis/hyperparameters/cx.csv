@@ -1,0 +1,5 @@
+cxpb,runs,mean_generations,median_generations,max_generations,min_generations,q1_generations,q3_generations,iqr_generations,generations_upper_lower,std_deviation_generations,converged_number,convergence_percent,mean_time_taken,std_deviation_time_taken,q1_time_taken,q3_time_taken,iqr_time_taken,time_taken_upper_lower
+0.2,20,17.75,16.0,39,1,8.0,28.25,20.25,13.0-23.0,11.55,20,100.0,601.07,397.74,287.2,880.27,593.07,438.66-783.57
+0.5,20,18.8,16.0,55,1,9.5,21.5,12.0,13.5-26.5,14.57,20,100.0,622.6,473.23,315.71,764.68,448.98,448.34-868.86
+0.7,20,18.7,15.0,44,1,8.25,29.0,20.75,13.45-25.05,13.3,20,100.0,618.82,453.57,289.14,976.49,687.35,441.71-839.06
+1.0,20,8.6,7.5,23,1,2.75,12.0,9.25,6.05-11.8,6.57,20,100.0,397.81,309.31,116.82,550.22,433.41,278.59-548.4

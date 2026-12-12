@@ -1,0 +1,5 @@
+method, generation, latency, ar
+surrogate, 1, 100.0, 0.9078947368421053
+surrogate, 1, 91.0, 0.8552631578947368
+surrogate, 1, 80.0, 0.8289473684210527
+surrogate, 1, 65.0, 0.8026315789473685
