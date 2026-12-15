@@ -1,0 +1,33 @@
+Mann-Whitney U tests: HiGENESIS Milan E vs 25N50E, final values per segment
+Two-sided, independent samples; SciPy method=asymptotic (tie correction).
+Runs with missing final values are dropped (n shows runs used).
+Holm-adjusted across the 12 segments within each parameter; significance level 0.05.
+U is for Milan E. A12 = P(Milan E < 25N50E) + 0.5 P(tie); >0.5 means Milan E tends lower.
+
+Final sigma
+  Segment  1 (n=20, 19): median 18.19 vs 13.99, U=233.0, p=0.2324, Holm p=1, A12=0.387 (small), significant=no
+  Segment  2 (n=20, 20): median 17.61 vs 13.1, U=240.0, p=0.2852, Holm p=1, A12=0.400 (small), significant=no
+  Segment  3 (n=20, 20): median 16.45 vs 13.1, U=223.0, p=0.5427, Holm p=1, A12=0.443 (negligible), significant=no
+  Segment  4 (n=20, 20): median 16.45 vs 13.41, U=208.0, p=0.8392, Holm p=1, A12=0.480 (negligible), significant=no
+  Segment  5 (n=20, 20): median 15.87 vs 13.1, U=212.0, p=0.7557, Holm p=1, A12=0.470 (negligible), significant=no
+  Segment  6 (n=20, 20): median 15.87 vs 13.41, U=210.0, p=0.7972, Holm p=1, A12=0.475 (negligible), significant=no
+  Segment  7 (n=20, 20): median 16.77 vs 13.18, U=239.0, p=0.2977, Holm p=1, A12=0.403 (small), significant=no
+  Segment  8 (n=20, 20): median 16.19 vs 13.18, U=233.0, p=0.3793, Holm p=1, A12=0.417 (small), significant=no
+  Segment  9 (n=20, 20): median 16.19 vs 13.18, U=220.0, p=0.5979, Holm p=1, A12=0.450 (negligible), significant=no
+  Segment 10 (n=20, 20): median 16.19 vs 13.18, U=231.0, p=0.4094, Holm p=1, A12=0.422 (small), significant=no
+  Segment 11 (n=20, 20): median 15.77 vs 13.18, U=214.0, p=0.715, Holm p=1, A12=0.465 (negligible), significant=no
+  Segment 12 (n=20, 20): median 14.56 vs 13.18, U=211.0, p=0.7764, Holm p=1, A12=0.472 (negligible), significant=no
+
+Final rejection point
+  Segment  1 (n=20, 19): median 0 vs 0, U=194.5, p=0.8906, Holm p=1, A12=0.488 (negligible), significant=no
+  Segment  2 (n=20, 20): median 0 vs 0, U=224.0, p=0.3625, Holm p=1, A12=0.440 (small), significant=no
+  Segment  3 (n=20, 20): median 0 vs 0, U=224.0, p=0.3625, Holm p=1, A12=0.440 (small), significant=no
+  Segment  4 (n=20, 20): median 0 vs 0, U=211.0, p=0.6679, Holm p=1, A12=0.472 (negligible), significant=no
+  Segment  5 (n=20, 20): median 0 vs 0, U=203.5, p=0.8961, Holm p=1, A12=0.491 (negligible), significant=no
+  Segment  6 (n=20, 20): median 0 vs 0, U=191.0, p=0.6147, Holm p=1, A12=0.522 (negligible), significant=no
+  Segment  7 (n=20, 20): median 0 vs 0, U=235.0, p=0.1586, Holm p=1, A12=0.412 (small), significant=no
+  Segment  8 (n=20, 20): median 0 vs 0, U=224.0, p=0.306, Holm p=1, A12=0.440 (small), significant=no
+  Segment  9 (n=20, 20): median 0 vs 0, U=213.0, p=0.5562, Holm p=1, A12=0.468 (negligible), significant=no
+  Segment 10 (n=20, 20): median 0 vs 0, U=224.0, p=0.306, Holm p=1, A12=0.440 (small), significant=no
+  Segment 11 (n=20, 20): median 0 vs 0, U=213.0, p=0.5562, Holm p=1, A12=0.468 (negligible), significant=no
+  Segment 12 (n=20, 20): median 0 vs 0, U=213.0, p=0.5562, Holm p=1, A12=0.468 (negligible), significant=no

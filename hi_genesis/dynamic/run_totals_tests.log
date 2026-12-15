@@ -1,0 +1,26 @@
+Mann-Whitney U tests on 12-segment run totals
+Two-sided, independent samples; SciPy method=asymptotic (tie correction).
+U is for the first algorithm; p-values are Holm-adjusted across three pairs
+within each topology and metric. Significance level: 0.05.
+RL count is episodes, not generations; cross-algorithm counts are not equivalent.
+Times are recorded segment execution times summed in seconds.
+
+milan / total_generations
+  GENESIS vs HiGENESIS (n=20, 20): U=400, p=6.72882542915e-08, Holm p=6.72882542915e-08, significant=yes
+  GENESIS vs RL (n=20, 20): U=0, p=7.94800193668e-09, Holm p=2.384400581e-08, significant=yes
+  HiGENESIS vs RL (n=20, 20): U=0, p=7.96260209453e-09, Holm p=2.384400581e-08, significant=yes
+
+milan / total_time_seconds
+  GENESIS vs HiGENESIS (n=20, 20): U=400, p=6.79561512817e-08, Holm p=2.03868453845e-07, significant=yes
+  GENESIS vs RL (n=20, 20): U=0, p=6.79561512817e-08, Holm p=2.03868453845e-07, significant=yes
+  HiGENESIS vs RL (n=20, 20): U=0, p=6.79561512817e-08, Holm p=2.03868453845e-07, significant=yes
+
+25n50e / total_generations
+  GENESIS vs HiGENESIS (n=20, 20): U=400, p=6.4949248071e-08, Holm p=6.4949248071e-08, significant=yes
+  GENESIS vs RL (n=20, 20): U=0, p=7.87535582108e-09, Holm p=2.30251868535e-08, significant=yes
+  HiGENESIS vs RL (n=20, 20): U=0, p=7.6750622845e-09, Holm p=2.30251868535e-08, significant=yes
+
+25n50e / total_time_seconds
+  GENESIS vs HiGENESIS (n=20, 20): U=400, p=6.79561512817e-08, Holm p=2.03868453845e-07, significant=yes
+  GENESIS vs RL (n=20, 20): U=0, p=6.79561512817e-08, Holm p=2.03868453845e-07, significant=yes
+  HiGENESIS vs RL (n=20, 20): U=0, p=6.79561512817e-08, Holm p=2.03868453845e-07, significant=yes

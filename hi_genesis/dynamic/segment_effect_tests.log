@@ -1,0 +1,65 @@
+Repeated-measures tests across segments 1-12, per configuration and parameter
+Omnibus: Friedman test (blocks = runs); effect size Kendall's W (tie-corrected chi2).
+Omnibus p-values are unadjusted; significance level 0.05.
+W guide: <0.1 negligible, <0.3 small, <0.5 medium, otherwise large.
+Post-hoc: consecutive-segment Wilcoxon signed-rank (later - earlier), rank-biserial r;
+Holm adjustment across the 11 comparisons of each configuration x parameter.
+Runs with any missing segment value are dropped from that configuration x parameter.
+
+Milan E / Final sigma
+  Friedman (n=20 runs, k=12): chi2=12.174, p=0.3507, Kendall's W=0.055 (negligible), significant=no
+    Segment  1 ->  2 (non-zero pairs=3): p=1, Holm p=1, r=+0.000, significant=no
+    Segment  2 ->  3 (non-zero pairs=1): p=1, Holm p=1, r=-1.000, significant=no
+    Segment  3 ->  4 (non-zero pairs=1): p=1, Holm p=1, r=+1.000, significant=no
+    Segment  4 ->  5 (non-zero pairs=4): p=0.125, Holm p=1, r=-1.000, significant=no
+    Segment  5 ->  6 (non-zero pairs=3): p=0.25, Holm p=1, r=+1.000, significant=no
+    Segment  6 ->  7 (non-zero pairs=8): p=0.5469, Holm p=1, r=+0.278, significant=no
+    Segment  7 ->  8 (non-zero pairs=3): p=1, Holm p=1, r=+0.000, significant=no
+    Segment  8 ->  9 (non-zero pairs=3): p=0.25, Holm p=1, r=-1.000, significant=no
+    Segment  9 -> 10 (non-zero pairs=1): p=1, Holm p=1, r=+1.000, significant=no
+    Segment 10 -> 11 (non-zero pairs=3): p=0.5, Holm p=1, r=-0.667, significant=no
+    Segment 11 -> 12 (non-zero pairs=2): p=1, Holm p=1, r=-0.333, significant=no
+
+Milan E / Final rejection point
+  Friedman (n=20 runs, k=12): chi2=12.211, p=0.348, Kendall's W=0.056 (negligible), significant=no
+    Segment  1 ->  2 (non-zero pairs=3): p=0.25, Holm p=1, r=-1.000, significant=no
+    Segment  2 ->  3 (non-zero pairs=1): p=1, Holm p=1, r=+1.000, significant=no
+    Segment  3 ->  4 (non-zero pairs=1): p=1, Holm p=1, r=-1.000, significant=no
+    Segment  4 ->  5 (non-zero pairs=3): p=1, Holm p=1, r=-0.333, significant=no
+    Segment  5 ->  6 (non-zero pairs=2): p=0.5, Holm p=1, r=-1.000, significant=no
+    Segment  6 ->  7 (non-zero pairs=4): p=0.125, Holm p=1, r=+1.000, significant=no
+    Segment  7 ->  8 (non-zero pairs=1): p=1, Holm p=1, r=-1.000, significant=no
+    Segment  8 ->  9 (non-zero pairs=1): p=1, Holm p=1, r=-1.000, significant=no
+    Segment  9 -> 10 (non-zero pairs=1): p=1, Holm p=1, r=+1.000, significant=no
+    Segment 10 -> 11 (non-zero pairs=1): p=1, Holm p=1, r=-1.000, significant=no
+    Segment 11 -> 12 (non-zero pairs=1): p=1, Holm p=1, r=+1.000, significant=no
+
+25N50E / Final sigma
+  Friedman (n=19 runs, k=12): chi2=12.318, p=0.3402, Kendall's W=0.059 (negligible), significant=no
+  Dropped runs (missing values): [18]
+    Segment  1 ->  2 (non-zero pairs=3): p=0.25, Holm p=1, r=-1.000, significant=no
+    Segment  2 ->  3: n/a (no non-zero differences)
+    Segment  3 ->  4 (non-zero pairs=2): p=0.5, Holm p=1, r=+1.000, significant=no
+    Segment  4 ->  5 (non-zero pairs=1): p=1, Holm p=1, r=-1.000, significant=no
+    Segment  5 ->  6 (non-zero pairs=1): p=1, Holm p=1, r=+1.000, significant=no
+    Segment  6 ->  7 (non-zero pairs=1): p=1, Holm p=1, r=-1.000, significant=no
+    Segment  7 ->  8: n/a (no non-zero differences)
+    Segment  8 ->  9: n/a (no non-zero differences)
+    Segment  9 -> 10: n/a (no non-zero differences)
+    Segment 10 -> 11: n/a (no non-zero differences)
+    Segment 11 -> 12: n/a (no non-zero differences)
+
+25N50E / Final rejection point
+  Friedman (n=19 runs, k=12): chi2=24.173, p=0.01203, Kendall's W=0.116 (small), significant=yes
+  Dropped runs (missing values): [18]
+    Segment  1 ->  2 (non-zero pairs=3): p=0.25, Holm p=1, r=-1.000, significant=no
+    Segment  2 ->  3: n/a (no non-zero differences)
+    Segment  3 ->  4 (non-zero pairs=2): p=1, Holm p=1, r=+0.333, significant=no
+    Segment  4 ->  5 (non-zero pairs=1): p=1, Holm p=1, r=-1.000, significant=no
+    Segment  5 ->  6 (non-zero pairs=1): p=1, Holm p=1, r=-1.000, significant=no
+    Segment  6 ->  7: n/a (no non-zero differences)
+    Segment  7 ->  8: n/a (no non-zero differences)
+    Segment  8 ->  9: n/a (no non-zero differences)
+    Segment  9 -> 10: n/a (no non-zero differences)
+    Segment 10 -> 11: n/a (no non-zero differences)
+    Segment 11 -> 12: n/a (no non-zero differences)

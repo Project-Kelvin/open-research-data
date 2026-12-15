@@ -1,0 +1,19 @@
+Static HiGENESIS final parameters: Milan A vs Milan B vs Milan C
+Runs are independent across configurations, so independent-sample tests are used.
+Omnibus: Kruskal-Wallis, effect size epsilon^2 = H/(n-1) (<0.01 negligible, <0.08 weak, <0.26 moderate, else strong); unadjusted, alpha 0.05.
+Post-hoc: two-sided Mann-Whitney U (asymptotic, tie-corrected), Holm-adjusted across the 3 pairs per parameter.
+A12 = P(first < second) + 0.5 P(tie); >0.5 means the first configuration tends lower.
+
+== Final sigma ==
+Kruskal-Wallis: n=60, H=6.996, p=0.03026, epsilon^2=0.119 (moderate), significant=yes
+Pairwise Mann-Whitney U:
+  Milan A vs Milan B: medians=10.91 vs 11.56, U=188.0, p=0.7557, Holm p=0.7557, A12=0.530 (negligible), significant=no
+  Milan A vs Milan C: medians=10.91 vs 19.12, U=108.0, p=0.01332, Holm p=0.03996, A12=0.730 (large), significant=yes
+  Milan B vs Milan C: medians=11.56 vs 19.12, U=125.0, p=0.04388, Holm p=0.08776, A12=0.688 (medium), significant=no
+
+== Final rejection point ==
+Kruskal-Wallis: n=60, H=27.150, p=1.272e-06, epsilon^2=0.460 (strong), significant=yes
+Pairwise Mann-Whitney U:
+  Milan A vs Milan B: medians=0.01 vs 0, U=229.5, p=0.4055, Holm p=0.4055, A12=0.426 (small), significant=no
+  Milan A vs Milan C: medians=0.01 vs 0.04481, U=43.0, p=2.05e-05, Holm p=4.1e-05, A12=0.892 (large), significant=yes
+  Milan B vs Milan C: medians=0 vs 0.04481, U=33.0, p=5.025e-06, Holm p=1.507e-05, A12=0.917 (large), significant=yes
